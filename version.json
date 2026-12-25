@@ -1,9 +1,9 @@
 {
-  "versionCode": 42,
-  "versionName": "4.19",
-  "apkUrl": "https://github.com/rifatautomation-rgb/budget-tracker-apk/releases/download/v4.19/budget-tracker.apk",
-  "sha256": "df73f1c972d64f1e709ed6e3ceb8632ac5d3c6460d848dc63b87b1a02ea47e2e",
-  "sizeBytes": 2713027,
+  "versionCode": 43,
+  "versionName": "4.20",
+  "apkUrl": "https://github.com/rifatautomation-rgb/budget-tracker-apk/releases/download/v4.20/budget-tracker.apk",
+  "sha256": "f3d5a426ab832621a3d3cdf65c91c417469b4bc7f121d759931d59a52c699c78",
+  "sizeBytes": 2713758,
   "notesEn": "In-app update: check and install new versions inside KhorchaBuli.",
   "notesBn": "অ্যাপের ভেতরেই আপডেট: খরচাবুলির ভেতর থেকেই নতুন সংস্করণ দেখুন ও ইনস্টল করুন।"
 }
