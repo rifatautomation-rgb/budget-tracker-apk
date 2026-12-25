@@ -1,9 +1,9 @@
 {
-  "versionCode": 53,
-  "versionName": "4.30",
-  "apkUrl": "https://github.com/rifatautomation-rgb/budget-tracker-apk/releases/download/v4.30/budget-tracker-v4.30.apk",
-  "sha256": "8b25a4514532887fe77388d2d33c9d7745814156bcc10ab9d5f6dd3a24b6b7ac",
-  "sizeBytes": 2743042,
+  "versionCode": 54,
+  "versionName": "4.31",
+  "apkUrl": "https://github.com/rifatautomation-rgb/budget-tracker-apk/releases/download/v4.31/budget-tracker-v4.31.apk",
+  "sha256": "3fcd1c9db2f6e798b1b68bc7b530887ad9ca2058df6f7fd6dd4c066ce05ca442",
+  "sizeBytes": 2742964,
   "notesEn": "KhorchaBuli - Hisab Nikash. Budget assistant. English/Bangla, AI quick add (alu = Potato). Your records stay on your phone unless you use sync: no account, no ads, no analytics. Internet is used for a daily automatic update check, when you tap Check for update / Update now, and for sync, to check the version and download the verified update. Notifications are for local reminders (salary day, savings deposit day, red-zone warning), on by default, turn off in Settings.",
   "notesBn": "খরচাবুলি - হিসাব নিকাশ। বাজেট সহকারী। বাংলা/English, AI কুইক অ্যাড (alu = আলু)। সিঙ্ক ব্যবহার না করলে আপনার রেকর্ড ফোনেই থাকে: কোনো অ্যাকাউন্ট নেই, বিজ্ঞাপন নেই, অ্যানালিটিক্স নেই। প্রতিদিন স্বয়ংক্রিয় আপডেট চেক, Check for update / Update now চাপলে, এবং সিঙ্কের জন্য ইন্টারনেট ব্যবহার হয়, সংস্করণ যাচাই ও যাচাইকৃত আপডেট ডাউনলোড করতে। নোটিফিকেশন লোকাল রিমাইন্ডারের জন্য (বেতনের দিন, সঞ্চয় জমার দিন, রেড-জোন সতর্কতা), ডিফল্টে চালু, Settings থেকে বন্ধ করুন।"
 }
